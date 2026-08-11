@@ -13,7 +13,7 @@ public class StudentDetails {
             Connection connection = DriverManager.getConnection(URL, username, password);
             Statement statement = connection.createStatement();
             ResultSet resultSet = statement.executeQuery(selectQuery);
-            System.out.println("id \t name \t       email \t        age");
+            System.out.println("id \t name \t     email \t        age");
             while (resultSet.next()) {
                 int id = resultSet.getInt(1);
                 String name = resultSet.getString(2);
